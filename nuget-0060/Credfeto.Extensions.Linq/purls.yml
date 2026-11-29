@@ -561,6 +561,8 @@
 - pkg:nuget/Credfeto.Extensions.Linq@1.0.173.2278-main
 - pkg:nuget/Credfeto.Extensions.Linq@1.0.173.2283-main
 - pkg:nuget/Credfeto.Extensions.Linq@1.0.173.2284-main
+- pkg:nuget/Credfeto.Extensions.Linq@1.0.174.2294
+- pkg:nuget/Credfeto.Extensions.Linq@1.0.175.2293-main
 - pkg:nuget/Credfeto.Extensions.Linq@1.0.18.158-main
 - pkg:nuget/Credfeto.Extensions.Linq@1.0.18.159-update-mezianto
 - pkg:nuget/Credfeto.Extensions.Linq@1.0.18.160-main
