@@ -7,6 +7,7 @@
 - pkg:nuget/Soenneker.Blazor.Floating.Windows@11.0.594
 - pkg:nuget/Soenneker.Blazor.Floating.Windows@11.0.595
 - pkg:nuget/Soenneker.Blazor.Floating.Windows@11.0.596
+- pkg:nuget/Soenneker.Blazor.Floating.Windows@11.0.611
 - pkg:nuget/Soenneker.Blazor.Floating.Windows@3.0.1
 - pkg:nuget/Soenneker.Blazor.Floating.Windows@3.0.10
 - pkg:nuget/Soenneker.Blazor.Floating.Windows@3.0.11
