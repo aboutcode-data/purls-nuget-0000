@@ -32,3 +32,4 @@
 - pkg:nuget/BaseLibrary.AutoUpdateMDL@24.7.8.1
 - pkg:nuget/BaseLibrary.AutoUpdateMDL@24.7.8.2
 - pkg:nuget/BaseLibrary.AutoUpdateMDL@24.7.9.1
+- pkg:nuget/BaseLibrary.AutoUpdateMDL@26.11.29.1
