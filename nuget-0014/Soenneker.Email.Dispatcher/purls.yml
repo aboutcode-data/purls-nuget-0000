@@ -9,6 +9,7 @@
 - pkg:nuget/Soenneker.Email.Dispatcher@11.0.542
 - pkg:nuget/Soenneker.Email.Dispatcher@11.0.548
 - pkg:nuget/Soenneker.Email.Dispatcher@11.0.552
+- pkg:nuget/Soenneker.Email.Dispatcher@11.0.555
 - pkg:nuget/Soenneker.Email.Dispatcher@3.0.10
 - pkg:nuget/Soenneker.Email.Dispatcher@3.0.11
 - pkg:nuget/Soenneker.Email.Dispatcher@3.0.12
