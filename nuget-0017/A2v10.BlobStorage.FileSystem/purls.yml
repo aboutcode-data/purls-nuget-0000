@@ -24,3 +24,5 @@
 - pkg:nuget/A2v10.BlobStorage.FileSystem@10.1.8641
 - pkg:nuget/A2v10.BlobStorage.FileSystem@10.1.8653
 - pkg:nuget/A2v10.BlobStorage.FileSystem@10.1.8660
+- pkg:nuget/A2v10.BlobStorage.FileSystem@10.1.8673
+- pkg:nuget/A2v10.BlobStorage.FileSystem@10.1.8674
