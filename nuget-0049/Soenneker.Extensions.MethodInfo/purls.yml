@@ -78,6 +78,7 @@
 - pkg:nuget/Soenneker.Extensions.MethodInfo@1.0.8
 - pkg:nuget/Soenneker.Extensions.MethodInfo@1.0.80
 - pkg:nuget/Soenneker.Extensions.MethodInfo@1.0.9
+- pkg:nuget/Soenneker.Extensions.MethodInfo@11.0.389
 - pkg:nuget/Soenneker.Extensions.MethodInfo@2.0.1
 - pkg:nuget/Soenneker.Extensions.MethodInfo@2.0.2
 - pkg:nuget/Soenneker.Extensions.MethodInfo@2.0.81
