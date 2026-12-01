@@ -13,3 +13,4 @@
 - pkg:nuget/dotnet-certificate-tool@2.0.6
 - pkg:nuget/dotnet-certificate-tool@2.0.7
 - pkg:nuget/dotnet-certificate-tool@2.0.9
+- pkg:nuget/dotnet-certificate-tool@2.2.0
