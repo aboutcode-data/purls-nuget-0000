@@ -1998,6 +1998,11 @@
 - pkg:nuget/FunFair.CodeAnalysis@7.2.33.2753-main
 - pkg:nuget/FunFair.CodeAnalysis@7.2.33.2754-ffs0041-console
 - pkg:nuget/FunFair.CodeAnalysis@7.2.33.2755-ffs0041-console
+- pkg:nuget/FunFair.CodeAnalysis@7.2.33.2791-generated-code
+- pkg:nuget/FunFair.CodeAnalysis@7.2.33.2792-pull-543-merge
+- pkg:nuget/FunFair.CodeAnalysis@7.2.33.2801-ffs0017-nested
+- pkg:nuget/FunFair.CodeAnalysis@7.2.33.2802-main
+- pkg:nuget/FunFair.CodeAnalysis@7.2.33.2803-ffs0017-nested
 - pkg:nuget/FunFair.CodeAnalysis@7.2.4.2104-main
 - pkg:nuget/FunFair.CodeAnalysis@7.2.4.2112-main
 - pkg:nuget/FunFair.CodeAnalysis@7.2.6.2131-benchmark-basel
