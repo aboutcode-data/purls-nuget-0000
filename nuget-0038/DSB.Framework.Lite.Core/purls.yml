@@ -2,6 +2,7 @@
 - pkg:nuget/DSB.Framework.Lite.Core@1.0.1-alpha
 - pkg:nuget/DSB.Framework.Lite.Core@1.0.15
 - pkg:nuget/DSB.Framework.Lite.Core@1.0.2-alpha
+- pkg:nuget/DSB.Framework.Lite.Core@1.0.20
 - pkg:nuget/DSB.Framework.Lite.Core@1.0.3-alpha
 - pkg:nuget/DSB.Framework.Lite.Core@1.0.4-alpha
 - pkg:nuget/DSB.Framework.Lite.Core@1.0.5-alpha
