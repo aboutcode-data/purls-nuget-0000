@@ -1,3 +1,4 @@
+- pkg:nuget/AMT.Extensions.Linq@10.0.1
 - pkg:nuget/AMT.Extensions.Linq@4.0.0
 - pkg:nuget/AMT.Extensions.Linq@4.1.0
 - pkg:nuget/AMT.Extensions.Linq@4.2.0
