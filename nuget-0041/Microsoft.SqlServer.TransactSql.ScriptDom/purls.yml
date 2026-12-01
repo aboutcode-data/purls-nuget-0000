@@ -35,3 +35,5 @@
 - pkg:nuget/Microsoft.SqlServer.TransactSql.ScriptDom@170.64.0
 - pkg:nuget/Microsoft.SqlServer.TransactSql.ScriptDom@170.82.0
 - pkg:nuget/Microsoft.SqlServer.TransactSql.ScriptDom@180.107.0
+- pkg:nuget/Microsoft.SqlServer.TransactSql.ScriptDom@180.140.0
+- pkg:nuget/Microsoft.SqlServer.TransactSql.ScriptDom@180.154.0
