@@ -2,6 +2,7 @@
 - pkg:nuget/Soenneker.Intercom.HttpClients@11.0.170
 - pkg:nuget/Soenneker.Intercom.HttpClients@11.0.186
 - pkg:nuget/Soenneker.Intercom.HttpClients@11.0.193
+- pkg:nuget/Soenneker.Intercom.HttpClients@11.0.194
 - pkg:nuget/Soenneker.Intercom.HttpClients@4.0.100
 - pkg:nuget/Soenneker.Intercom.HttpClients@4.0.105
 - pkg:nuget/Soenneker.Intercom.HttpClients@4.0.109
