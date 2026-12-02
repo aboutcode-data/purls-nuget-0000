@@ -429,4 +429,5 @@
 - pkg:nuget/Xamarin.Regula.FaceApi.Android@8.5.1344-rc
 - pkg:nuget/Xamarin.Regula.FaceApi.Android@8.5.1357-rc
 - pkg:nuget/Xamarin.Regula.FaceApi.Android@8.5.1373-nightly
+- pkg:nuget/Xamarin.Regula.FaceApi.Android@8.5.1374
 - pkg:nuget/Xamarin.Regula.FaceApi.Android@9.8.1038-rc
