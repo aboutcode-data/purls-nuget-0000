@@ -1,3 +1,4 @@
+- pkg:nuget/LINGYUN.Abp.OpenApi.OpenIddict@10.7.0
 - pkg:nuget/LINGYUN.Abp.OpenApi.OpenIddict@8.1.2
 - pkg:nuget/LINGYUN.Abp.OpenApi.OpenIddict@8.1.3
 - pkg:nuget/LINGYUN.Abp.OpenApi.OpenIddict@8.2.0
