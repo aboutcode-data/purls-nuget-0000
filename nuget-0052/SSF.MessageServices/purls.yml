@@ -12,3 +12,5 @@
 - pkg:nuget/SSF.MessageServices@2.48.0
 - pkg:nuget/SSF.MessageServices@2.50.0
 - pkg:nuget/SSF.MessageServices@2.58.0
+- pkg:nuget/SSF.MessageServices@2.62.0
+- pkg:nuget/SSF.MessageServices@2.64.0
