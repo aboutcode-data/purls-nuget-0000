@@ -175,6 +175,7 @@
 - pkg:nuget/Sitko.Core.Storage.ImgProxy@13.0.0-beta.2
 - pkg:nuget/Sitko.Core.Storage.ImgProxy@13.1.1
 - pkg:nuget/Sitko.Core.Storage.ImgProxy@13.1.2
+- pkg:nuget/Sitko.Core.Storage.ImgProxy@13.3.0
 - pkg:nuget/Sitko.Core.Storage.ImgProxy@6.12.0
 - pkg:nuget/Sitko.Core.Storage.ImgProxy@6.13.0
 - pkg:nuget/Sitko.Core.Storage.ImgProxy@6.13.1
