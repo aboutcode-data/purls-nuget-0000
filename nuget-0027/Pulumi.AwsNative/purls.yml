@@ -1042,6 +1042,8 @@
 - pkg:nuget/Pulumi.AwsNative@1.87.0-alpha.1795616279
 - pkg:nuget/Pulumi.AwsNative@1.87.0-alpha.1795671933
 - pkg:nuget/Pulumi.AwsNative@1.87.0-alpha.1795673607
+- pkg:nuget/Pulumi.AwsNative@1.87.0-alpha.1796262012
+- pkg:nuget/Pulumi.AwsNative@1.87.0-alpha.1796263735
 - pkg:nuget/Pulumi.AwsNative@1.9.0
 - pkg:nuget/Pulumi.AwsNative@1.9.0-alpha.1731604085
 - pkg:nuget/Pulumi.AwsNative@1.9.0-alpha.1731924502
