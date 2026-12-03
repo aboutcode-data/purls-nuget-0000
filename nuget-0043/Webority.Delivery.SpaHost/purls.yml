@@ -27,3 +27,5 @@
 - pkg:nuget/Webority.Delivery.SpaHost@0.70.3
 - pkg:nuget/Webority.Delivery.SpaHost@0.71.0
 - pkg:nuget/Webority.Delivery.SpaHost@0.72.1
+- pkg:nuget/Webority.Delivery.SpaHost@0.72.3
+- pkg:nuget/Webority.Delivery.SpaHost@0.73.0
