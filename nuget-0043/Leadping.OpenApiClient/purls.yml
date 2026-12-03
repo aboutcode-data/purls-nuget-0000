@@ -1,3 +1,12 @@
+- pkg:nuget/Leadping.OpenApiClient@1.0.100
+- pkg:nuget/Leadping.OpenApiClient@1.0.101
+- pkg:nuget/Leadping.OpenApiClient@1.0.116
+- pkg:nuget/Leadping.OpenApiClient@1.0.118
+- pkg:nuget/Leadping.OpenApiClient@1.0.120
+- pkg:nuget/Leadping.OpenApiClient@1.0.122
+- pkg:nuget/Leadping.OpenApiClient@1.0.124
+- pkg:nuget/Leadping.OpenApiClient@1.0.131
+- pkg:nuget/Leadping.OpenApiClient@1.0.137
 - pkg:nuget/Leadping.OpenApiClient@1.0.17
 - pkg:nuget/Leadping.OpenApiClient@1.0.19
 - pkg:nuget/Leadping.OpenApiClient@1.0.25
@@ -8,3 +17,8 @@
 - pkg:nuget/Leadping.OpenApiClient@1.0.55
 - pkg:nuget/Leadping.OpenApiClient@1.0.64
 - pkg:nuget/Leadping.OpenApiClient@1.0.74
+- pkg:nuget/Leadping.OpenApiClient@1.0.82
+- pkg:nuget/Leadping.OpenApiClient@1.0.85
+- pkg:nuget/Leadping.OpenApiClient@1.0.93
+- pkg:nuget/Leadping.OpenApiClient@1.0.95
+- pkg:nuget/Leadping.OpenApiClient@1.0.97
