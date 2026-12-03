@@ -12,3 +12,5 @@
 - pkg:nuget/Limbo.Umbraco.Tables@13.0.0-beta001
 - pkg:nuget/Limbo.Umbraco.Tables@13.0.1
 - pkg:nuget/Limbo.Umbraco.Tables@13.0.2
+- pkg:nuget/Limbo.Umbraco.Tables@17.0.0-alpha004
+- pkg:nuget/Limbo.Umbraco.Tables@17.0.0-alpha005
