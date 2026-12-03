@@ -31,6 +31,10 @@
 - pkg:nuget/Soenneker.Instantly.Suite@11.0.4402
 - pkg:nuget/Soenneker.Instantly.Suite@11.0.4428
 - pkg:nuget/Soenneker.Instantly.Suite@11.0.4430
+- pkg:nuget/Soenneker.Instantly.Suite@11.0.4436
+- pkg:nuget/Soenneker.Instantly.Suite@11.0.4438
+- pkg:nuget/Soenneker.Instantly.Suite@11.0.4443
+- pkg:nuget/Soenneker.Instantly.Suite@11.0.4447
 - pkg:nuget/Soenneker.Instantly.Suite@3.0.1
 - pkg:nuget/Soenneker.Instantly.Suite@3.0.10
 - pkg:nuget/Soenneker.Instantly.Suite@3.0.100
