@@ -5,6 +5,10 @@
 - pkg:nuget/Soenneker.Telnyx.PublicKeys@11.0.123
 - pkg:nuget/Soenneker.Telnyx.PublicKeys@11.0.133
 - pkg:nuget/Soenneker.Telnyx.PublicKeys@11.0.136
+- pkg:nuget/Soenneker.Telnyx.PublicKeys@11.0.142
+- pkg:nuget/Soenneker.Telnyx.PublicKeys@11.0.143
+- pkg:nuget/Soenneker.Telnyx.PublicKeys@11.0.150
+- pkg:nuget/Soenneker.Telnyx.PublicKeys@11.0.152
 - pkg:nuget/Soenneker.Telnyx.PublicKeys@11.0.97
 - pkg:nuget/Soenneker.Telnyx.PublicKeys@4.0.11
 - pkg:nuget/Soenneker.Telnyx.PublicKeys@4.0.23
