@@ -5,6 +5,14 @@
 - pkg:nuget/Soenneker.Shopify.GraphQlClientUtil@11.0.256
 - pkg:nuget/Soenneker.Shopify.GraphQlClientUtil@11.0.268
 - pkg:nuget/Soenneker.Shopify.GraphQlClientUtil@11.0.272
+- pkg:nuget/Soenneker.Shopify.GraphQlClientUtil@11.0.285
+- pkg:nuget/Soenneker.Shopify.GraphQlClientUtil@11.0.286
+- pkg:nuget/Soenneker.Shopify.GraphQlClientUtil@11.0.287
+- pkg:nuget/Soenneker.Shopify.GraphQlClientUtil@11.0.288
+- pkg:nuget/Soenneker.Shopify.GraphQlClientUtil@11.0.296
+- pkg:nuget/Soenneker.Shopify.GraphQlClientUtil@11.0.300
+- pkg:nuget/Soenneker.Shopify.GraphQlClientUtil@11.0.303
+- pkg:nuget/Soenneker.Shopify.GraphQlClientUtil@11.0.305
 - pkg:nuget/Soenneker.Shopify.GraphQlClientUtil@4.0.112
 - pkg:nuget/Soenneker.Shopify.GraphQlClientUtil@4.0.115
 - pkg:nuget/Soenneker.Shopify.GraphQlClientUtil@4.0.116
