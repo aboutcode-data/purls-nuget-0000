@@ -1,3 +1,5 @@
 - pkg:nuget/Lobasoft.Identity.Abstractions@1.0.0
 - pkg:nuget/Lobasoft.Identity.Abstractions@1.0.1
 - pkg:nuget/Lobasoft.Identity.Abstractions@1.0.2
+- pkg:nuget/Lobasoft.Identity.Abstractions@2.0.1
+- pkg:nuget/Lobasoft.Identity.Abstractions@2.0.5
