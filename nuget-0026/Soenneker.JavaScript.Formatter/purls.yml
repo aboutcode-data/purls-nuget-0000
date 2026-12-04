@@ -9,6 +9,8 @@
 - pkg:nuget/Soenneker.JavaScript.Formatter@11.0.191
 - pkg:nuget/Soenneker.JavaScript.Formatter@11.0.195
 - pkg:nuget/Soenneker.JavaScript.Formatter@11.0.197
+- pkg:nuget/Soenneker.JavaScript.Formatter@11.0.211
+- pkg:nuget/Soenneker.JavaScript.Formatter@11.0.213
 - pkg:nuget/Soenneker.JavaScript.Formatter@4.0.1
 - pkg:nuget/Soenneker.JavaScript.Formatter@4.0.117
 - pkg:nuget/Soenneker.JavaScript.Formatter@4.0.122
