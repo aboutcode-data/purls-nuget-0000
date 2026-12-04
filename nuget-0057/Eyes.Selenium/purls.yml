@@ -304,3 +304,4 @@
 - pkg:nuget/Eyes.Selenium@3.9.0
 - pkg:nuget/Eyes.Selenium@3.90.1
 - pkg:nuget/Eyes.Selenium@3.91.0
+- pkg:nuget/Eyes.Selenium@3.93.1
