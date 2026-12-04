@@ -4,3 +4,5 @@
 - pkg:nuget/ByteShelfCommon@1.2.0
 - pkg:nuget/ByteShelfCommon@1.2.1
 - pkg:nuget/ByteShelfCommon@1.2.2
+- pkg:nuget/ByteShelfCommon@3.0.0
+- pkg:nuget/ByteShelfCommon@4.0.1
