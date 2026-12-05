@@ -1,2 +1,5 @@
 - pkg:nuget/Compze.Tessaging.Transport.AspNetCore@0.5.2-alpha
 - pkg:nuget/Compze.Tessaging.Transport.AspNetCore@0.5.4-alpha
+- pkg:nuget/Compze.Tessaging.Transport.AspNetCore@0.8.6-alpha
+- pkg:nuget/Compze.Tessaging.Transport.AspNetCore@0.8.7-alpha
+- pkg:nuget/Compze.Tessaging.Transport.AspNetCore@0.8.9-alpha
