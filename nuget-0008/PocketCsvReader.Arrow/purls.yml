@@ -1,3 +1,5 @@
+- pkg:nuget/PocketCsvReader.Arrow@2.100.0
+- pkg:nuget/PocketCsvReader.Arrow@2.101.1
 - pkg:nuget/PocketCsvReader.Arrow@2.51.0
 - pkg:nuget/PocketCsvReader.Arrow@2.53.0
 - pkg:nuget/PocketCsvReader.Arrow@2.63.0
