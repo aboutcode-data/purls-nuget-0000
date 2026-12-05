@@ -9,6 +9,9 @@
 - pkg:nuget/Soenneker.WorkOs.Auth@11.0.171
 - pkg:nuget/Soenneker.WorkOs.Auth@11.0.184
 - pkg:nuget/Soenneker.WorkOs.Auth@11.0.189
+- pkg:nuget/Soenneker.WorkOs.Auth@11.0.193
+- pkg:nuget/Soenneker.WorkOs.Auth@11.0.197
+- pkg:nuget/Soenneker.WorkOs.Auth@11.0.199
 - pkg:nuget/Soenneker.WorkOs.Auth@4.0.11
 - pkg:nuget/Soenneker.WorkOs.Auth@4.0.112
 - pkg:nuget/Soenneker.WorkOs.Auth@4.0.117
