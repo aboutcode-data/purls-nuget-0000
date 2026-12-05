@@ -1,5 +1,6 @@
 - pkg:nuget/Orleans.Lattice.Replication.Grpc@10.0.0
 - pkg:nuget/Orleans.Lattice.Replication.Grpc@10.2.0
+- pkg:nuget/Orleans.Lattice.Replication.Grpc@10.5.0
 - pkg:nuget/Orleans.Lattice.Replication.Grpc@3.4.0
 - pkg:nuget/Orleans.Lattice.Replication.Grpc@6.0.1
 - pkg:nuget/Orleans.Lattice.Replication.Grpc@6.2.0
