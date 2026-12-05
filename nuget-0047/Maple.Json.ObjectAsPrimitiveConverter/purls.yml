@@ -1,2 +1,5 @@
 - pkg:nuget/Maple.Json.ObjectAsPrimitiveConverter@2.0.12
 - pkg:nuget/Maple.Json.ObjectAsPrimitiveConverter@2.0.8
+- pkg:nuget/Maple.Json.ObjectAsPrimitiveConverter@2.1.12
+- pkg:nuget/Maple.Json.ObjectAsPrimitiveConverter@2.1.14
+- pkg:nuget/Maple.Json.ObjectAsPrimitiveConverter@2.1.16
