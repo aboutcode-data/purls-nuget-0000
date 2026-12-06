@@ -20,6 +20,7 @@
 - pkg:nuget/YuckQi.Domain.Validation@1.2.0
 - pkg:nuget/YuckQi.Domain.Validation@1.3.0
 - pkg:nuget/YuckQi.Domain.Validation@1.3.1
+- pkg:nuget/YuckQi.Domain.Validation@10.5.1
 - pkg:nuget/YuckQi.Domain.Validation@6.0.0
 - pkg:nuget/YuckQi.Domain.Validation@6.0.1
 - pkg:nuget/YuckQi.Domain.Validation@6.0.2
