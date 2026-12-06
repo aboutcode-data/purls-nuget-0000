@@ -19,6 +19,7 @@
 - pkg:nuget/YuckQi.Application.Core@0.7.1
 - pkg:nuget/YuckQi.Application.Core@0.7.2
 - pkg:nuget/YuckQi.Application.Core@1.0.1
+- pkg:nuget/YuckQi.Application.Core@10.5.1
 - pkg:nuget/YuckQi.Application.Core@6.0.0
 - pkg:nuget/YuckQi.Application.Core@6.0.1
 - pkg:nuget/YuckQi.Application.Core@6.0.2
