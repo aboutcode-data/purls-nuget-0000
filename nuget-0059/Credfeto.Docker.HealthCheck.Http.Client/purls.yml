@@ -546,3 +546,9 @@
 - pkg:nuget/Credfeto.Docker.HealthCheck.Http.Client@0.0.96.1512-main
 - pkg:nuget/Credfeto.Docker.HealthCheck.Http.Client@0.0.98.1533-main
 - pkg:nuget/Credfeto.Docker.HealthCheck.Http.Client@0.0.98.1534-main
+- pkg:nuget/Credfeto.Docker.HealthCheck.Http.Client@0.0.98.1556-main
+- pkg:nuget/Credfeto.Docker.HealthCheck.Http.Client@0.0.98.1558-main
+- pkg:nuget/Credfeto.Docker.HealthCheck.Http.Client@0.0.98.1559-main
+- pkg:nuget/Credfeto.Docker.HealthCheck.Http.Client@0.0.98.1560-main
+- pkg:nuget/Credfeto.Docker.HealthCheck.Http.Client@0.0.98.1564-main
+- pkg:nuget/Credfeto.Docker.HealthCheck.Http.Client@0.0.98.1565-main
