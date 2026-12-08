@@ -35,3 +35,5 @@
 - pkg:nuget/ZYC.CoreToolkit.Abstractions@3.7.0
 - pkg:nuget/ZYC.CoreToolkit.Abstractions@3.8.6
 - pkg:nuget/ZYC.CoreToolkit.Abstractions@3.9.2
+- pkg:nuget/ZYC.CoreToolkit.Abstractions@4.0.7
+- pkg:nuget/ZYC.CoreToolkit.Abstractions@4.0.8
