@@ -407,6 +407,8 @@
 - pkg:nuget/Credfeto.Version.Information.Generator@1.0.155.1978-main
 - pkg:nuget/Credfeto.Version.Information.Generator@1.0.155.1979-main
 - pkg:nuget/Credfeto.Version.Information.Generator@1.0.156.1986-main
+- pkg:nuget/Credfeto.Version.Information.Generator@1.0.156.1993-main
+- pkg:nuget/Credfeto.Version.Information.Generator@1.0.156.1994-main
 - pkg:nuget/Credfeto.Version.Information.Generator@1.0.16.142-main
 - pkg:nuget/Credfeto.Version.Information.Generator@1.0.16.143-main
 - pkg:nuget/Credfeto.Version.Information.Generator@1.0.16.144
