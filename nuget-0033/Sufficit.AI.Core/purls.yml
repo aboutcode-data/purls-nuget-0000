@@ -58,6 +58,9 @@
 - pkg:nuget/Sufficit.AI.Core@1.26.1204.1701
 - pkg:nuget/Sufficit.AI.Core@1.26.1205.1649
 - pkg:nuget/Sufficit.AI.Core@1.26.1207.1724
+- pkg:nuget/Sufficit.AI.Core@1.26.1208.1220
+- pkg:nuget/Sufficit.AI.Core@1.26.1208.1222
+- pkg:nuget/Sufficit.AI.Core@1.26.1208.1225
 - pkg:nuget/Sufficit.AI.Core@1.26.505.1449
 - pkg:nuget/Sufficit.AI.Core@1.26.505.1520
 - pkg:nuget/Sufficit.AI.Core@1.26.514.1929
