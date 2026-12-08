@@ -1,5 +1,7 @@
 - pkg:nuget/OrleansDurableStateMachines@1.0.0-alpha.1
 - pkg:nuget/OrleansDurableStateMachines@1.0.0-alpha.10
+- pkg:nuget/OrleansDurableStateMachines@1.0.0-alpha.11
+- pkg:nuget/OrleansDurableStateMachines@1.0.0-alpha.12
 - pkg:nuget/OrleansDurableStateMachines@1.0.0-alpha.2
 - pkg:nuget/OrleansDurableStateMachines@1.0.0-alpha.3
 - pkg:nuget/OrleansDurableStateMachines@1.0.0-alpha.4
