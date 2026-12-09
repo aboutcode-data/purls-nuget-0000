@@ -10,6 +10,7 @@
 - pkg:nuget/Soenneker.Cloudflare.Turnstile.Client@11.0.1687
 - pkg:nuget/Soenneker.Cloudflare.Turnstile.Client@11.0.1689
 - pkg:nuget/Soenneker.Cloudflare.Turnstile.Client@11.0.1691
+- pkg:nuget/Soenneker.Cloudflare.Turnstile.Client@11.0.1695
 - pkg:nuget/Soenneker.Cloudflare.Turnstile.Client@2.1.1
 - pkg:nuget/Soenneker.Cloudflare.Turnstile.Client@2.1.10
 - pkg:nuget/Soenneker.Cloudflare.Turnstile.Client@2.1.100
