@@ -4,6 +4,8 @@
 - pkg:nuget/Soenneker.Email.Util@11.0.751
 - pkg:nuget/Soenneker.Email.Util@11.0.752
 - pkg:nuget/Soenneker.Email.Util@11.0.785
+- pkg:nuget/Soenneker.Email.Util@11.0.801
+- pkg:nuget/Soenneker.Email.Util@11.0.803
 - pkg:nuget/Soenneker.Email.Util@3.0.1
 - pkg:nuget/Soenneker.Email.Util@3.0.10
 - pkg:nuget/Soenneker.Email.Util@3.0.100
