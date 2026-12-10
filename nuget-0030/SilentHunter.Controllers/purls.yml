@@ -4,3 +4,4 @@
 - pkg:nuget/SilentHunter.Controllers@0.10.0-rc1-032
 - pkg:nuget/SilentHunter.Controllers@1.0.0
 - pkg:nuget/SilentHunter.Controllers@2.2.0
+- pkg:nuget/SilentHunter.Controllers@4.0.1
