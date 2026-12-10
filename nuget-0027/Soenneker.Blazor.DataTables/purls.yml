@@ -19,6 +19,7 @@
 - pkg:nuget/Soenneker.Blazor.DataTables@11.0.3246
 - pkg:nuget/Soenneker.Blazor.DataTables@11.0.3252
 - pkg:nuget/Soenneker.Blazor.DataTables@11.0.3267
+- pkg:nuget/Soenneker.Blazor.DataTables@11.0.3290
 - pkg:nuget/Soenneker.Blazor.DataTables@2.1.10
 - pkg:nuget/Soenneker.Blazor.DataTables@2.1.100
 - pkg:nuget/Soenneker.Blazor.DataTables@2.1.101

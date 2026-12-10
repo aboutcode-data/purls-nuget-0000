@@ -598,6 +598,8 @@
 - pkg:nuget/Credfeto.Extensions.Linq@1.0.18.173-main
 - pkg:nuget/Credfeto.Extensions.Linq@1.0.18.174
 - pkg:nuget/Credfeto.Extensions.Linq@1.0.180.2386-main
+- pkg:nuget/Credfeto.Extensions.Linq@1.0.180.2395-main
+- pkg:nuget/Credfeto.Extensions.Linq@1.0.180.2396-main
 - pkg:nuget/Credfeto.Extensions.Linq@1.0.19.175-main
 - pkg:nuget/Credfeto.Extensions.Linq@1.0.19.176-main
 - pkg:nuget/Credfeto.Extensions.Linq@1.0.19.177-main
