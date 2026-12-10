@@ -9,6 +9,7 @@
 - pkg:nuget/Soenneker.Kiota.Util@11.0.210
 - pkg:nuget/Soenneker.Kiota.Util@11.0.215
 - pkg:nuget/Soenneker.Kiota.Util@11.0.217
+- pkg:nuget/Soenneker.Kiota.Util@11.0.223
 - pkg:nuget/Soenneker.Kiota.Util@4.0.107
 - pkg:nuget/Soenneker.Kiota.Util@4.0.108
 - pkg:nuget/Soenneker.Kiota.Util@4.0.117
