@@ -100,6 +100,7 @@
 - pkg:nuget/FunFair.BuildCheck.linux-x64@474.2.23.3028-main
 - pkg:nuget/FunFair.BuildCheck.linux-x64@474.2.23.3032-main
 - pkg:nuget/FunFair.BuildCheck.linux-x64@474.2.23.3036-main
+- pkg:nuget/FunFair.BuildCheck.linux-x64@474.2.23.3044-dotnet-sdk-11-0
 - pkg:nuget/FunFair.BuildCheck.linux-x64@474.2.4.2013-main
 - pkg:nuget/FunFair.BuildCheck.linux-x64@474.2.4.2014-main
 - pkg:nuget/FunFair.BuildCheck.linux-x64@474.2.4.2034-main
