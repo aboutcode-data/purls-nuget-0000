@@ -13,6 +13,8 @@
 - pkg:nuget/Soenneker.Shopify.GraphQlClientUtil@11.0.300
 - pkg:nuget/Soenneker.Shopify.GraphQlClientUtil@11.0.303
 - pkg:nuget/Soenneker.Shopify.GraphQlClientUtil@11.0.305
+- pkg:nuget/Soenneker.Shopify.GraphQlClientUtil@11.0.308
+- pkg:nuget/Soenneker.Shopify.GraphQlClientUtil@11.0.309
 - pkg:nuget/Soenneker.Shopify.GraphQlClientUtil@4.0.112
 - pkg:nuget/Soenneker.Shopify.GraphQlClientUtil@4.0.115
 - pkg:nuget/Soenneker.Shopify.GraphQlClientUtil@4.0.116
