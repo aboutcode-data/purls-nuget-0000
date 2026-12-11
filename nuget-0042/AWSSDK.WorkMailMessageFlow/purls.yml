@@ -1079,3 +1079,4 @@
 - pkg:nuget/AWSSDK.WorkMailMessageFlow@4.0.2.21
 - pkg:nuget/AWSSDK.WorkMailMessageFlow@4.0.3.5
 - pkg:nuget/AWSSDK.WorkMailMessageFlow@4.1.0.5
+- pkg:nuget/AWSSDK.WorkMailMessageFlow@4.1.0.6
