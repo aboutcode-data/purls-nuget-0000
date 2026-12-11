@@ -8,6 +8,7 @@
 - pkg:nuget/Pulumi.Cloud.Sdk@2026.11.3
 - pkg:nuget/Pulumi.Cloud.Sdk@2026.11.9
 - pkg:nuget/Pulumi.Cloud.Sdk@2026.12.7-post1208
+- pkg:nuget/Pulumi.Cloud.Sdk@2026.12.9-post1542
 - pkg:nuget/Pulumi.Cloud.Sdk@2026.8.27
 - pkg:nuget/Pulumi.Cloud.Sdk@2026.9.1
 - pkg:nuget/Pulumi.Cloud.Sdk@2026.9.14-post1311
