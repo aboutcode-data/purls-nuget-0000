@@ -4,6 +4,7 @@
 - pkg:nuget/Alvecta.Foundation.Deployment.Cdk@10.4.105
 - pkg:nuget/Alvecta.Foundation.Deployment.Cdk@11.1.107
 - pkg:nuget/Alvecta.Foundation.Deployment.Cdk@11.2.108
+- pkg:nuget/Alvecta.Foundation.Deployment.Cdk@11.4.110
 - pkg:nuget/Alvecta.Foundation.Deployment.Cdk@2.4.31
 - pkg:nuget/Alvecta.Foundation.Deployment.Cdk@5.0.48
 - pkg:nuget/Alvecta.Foundation.Deployment.Cdk@5.0.49
