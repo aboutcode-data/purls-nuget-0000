@@ -23,6 +23,9 @@
 - pkg:nuget/Soenneker.GitHub.Repositories.Discussions@11.0.1791
 - pkg:nuget/Soenneker.GitHub.Repositories.Discussions@11.0.1792
 - pkg:nuget/Soenneker.GitHub.Repositories.Discussions@11.0.1793
+- pkg:nuget/Soenneker.GitHub.Repositories.Discussions@11.0.1798
+- pkg:nuget/Soenneker.GitHub.Repositories.Discussions@11.0.1800
+- pkg:nuget/Soenneker.GitHub.Repositories.Discussions@11.0.1802
 - pkg:nuget/Soenneker.GitHub.Repositories.Discussions@3.0.1
 - pkg:nuget/Soenneker.GitHub.Repositories.Discussions@3.0.10
 - pkg:nuget/Soenneker.GitHub.Repositories.Discussions@3.0.100
