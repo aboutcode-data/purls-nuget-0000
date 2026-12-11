@@ -11,6 +11,7 @@
 - pkg:nuget/CK.Observable.SignalRWatcher@17.1.1
 - pkg:nuget/CK.Observable.SignalRWatcher@18.0.0
 - pkg:nuget/CK.Observable.SignalRWatcher@18.1.1
+- pkg:nuget/CK.Observable.SignalRWatcher@20.0.0
 - pkg:nuget/CK.Observable.SignalRWatcher@7.0.1
 - pkg:nuget/CK.Observable.SignalRWatcher@7.0.2
 - pkg:nuget/CK.Observable.SignalRWatcher@7.1.0
