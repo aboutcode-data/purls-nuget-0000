@@ -51,5 +51,6 @@
 - pkg:nuget/CK.DB.Actor.ActorEMail.NonUnique.Tests@28.0.0
 - pkg:nuget/CK.DB.Actor.ActorEMail.NonUnique.Tests@28.1.1
 - pkg:nuget/CK.DB.Actor.ActorEMail.NonUnique.Tests@29.0.0
+- pkg:nuget/CK.DB.Actor.ActorEMail.NonUnique.Tests@30.0.0
 - pkg:nuget/CK.DB.Actor.ActorEMail.NonUnique.Tests@9.0.0
 - pkg:nuget/CK.DB.Actor.ActorEMail.NonUnique.Tests@9.0.1

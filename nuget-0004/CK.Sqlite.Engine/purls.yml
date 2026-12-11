@@ -10,4 +10,5 @@
 - pkg:nuget/CK.Sqlite.Engine@14.1.1
 - pkg:nuget/CK.Sqlite.Engine@15.0.0
 - pkg:nuget/CK.Sqlite.Engine@15.1.1
+- pkg:nuget/CK.Sqlite.Engine@17.0.0
 - pkg:nuget/CK.Sqlite.Engine@9.0.0
