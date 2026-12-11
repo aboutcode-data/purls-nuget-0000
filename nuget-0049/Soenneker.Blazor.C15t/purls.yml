@@ -15,6 +15,9 @@
 - pkg:nuget/Soenneker.Blazor.C15t@11.0.198
 - pkg:nuget/Soenneker.Blazor.C15t@11.0.205
 - pkg:nuget/Soenneker.Blazor.C15t@11.0.207
+- pkg:nuget/Soenneker.Blazor.C15t@11.0.221
+- pkg:nuget/Soenneker.Blazor.C15t@11.0.225
+- pkg:nuget/Soenneker.Blazor.C15t@11.0.232
 - pkg:nuget/Soenneker.Blazor.C15t@4.0.106
 - pkg:nuget/Soenneker.Blazor.C15t@4.0.11
 - pkg:nuget/Soenneker.Blazor.C15t@4.0.110
