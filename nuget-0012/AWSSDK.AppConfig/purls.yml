@@ -1060,3 +1060,4 @@
 - pkg:nuget/AWSSDK.AppConfig@4.0.3.22
 - pkg:nuget/AWSSDK.AppConfig@4.0.3.30
 - pkg:nuget/AWSSDK.AppConfig@4.0.4.5
+- pkg:nuget/AWSSDK.AppConfig@4.1.0.6
