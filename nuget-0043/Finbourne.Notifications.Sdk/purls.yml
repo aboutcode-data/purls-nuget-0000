@@ -124,3 +124,4 @@
 - pkg:nuget/Finbourne.Notifications.Sdk@2.3.7
 - pkg:nuget/Finbourne.Notifications.Sdk@2.3.8
 - pkg:nuget/Finbourne.Notifications.Sdk@2.3.9
+- pkg:nuget/Finbourne.Notifications.Sdk@3.0.5
