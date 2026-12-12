@@ -1,1 +1,2 @@
 - pkg:nuget/Resrcify.SharedKernel.IntegrationTesting@1.16.3
+- pkg:nuget/Resrcify.SharedKernel.IntegrationTesting@7.0.0
