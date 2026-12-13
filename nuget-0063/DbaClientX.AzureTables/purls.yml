@@ -1,2 +1,3 @@
 - pkg:nuget/DbaClientX.AzureTables@0.3.0
 - pkg:nuget/DbaClientX.AzureTables@1.0.26
+- pkg:nuget/DbaClientX.AzureTables@1.0.27
