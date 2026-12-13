@@ -59,4 +59,6 @@
 - pkg:nuget/Webority.Security.WebAuthn@0.81.0
 - pkg:nuget/Webority.Security.WebAuthn@0.86.0
 - pkg:nuget/Webority.Security.WebAuthn@0.86.1
+- pkg:nuget/Webority.Security.WebAuthn@0.88.0
 - pkg:nuget/Webority.Security.WebAuthn@0.9.0
+- pkg:nuget/Webority.Security.WebAuthn@0.92.0
