@@ -166,6 +166,8 @@
 - pkg:nuget/StockSharp.Xaml.Charting@5.0.256
 - pkg:nuget/StockSharp.Xaml.Charting@5.0.258
 - pkg:nuget/StockSharp.Xaml.Charting@5.0.26
+- pkg:nuget/StockSharp.Xaml.Charting@5.0.261
+- pkg:nuget/StockSharp.Xaml.Charting@5.0.262
 - pkg:nuget/StockSharp.Xaml.Charting@5.0.27
 - pkg:nuget/StockSharp.Xaml.Charting@5.0.28
 - pkg:nuget/StockSharp.Xaml.Charting@5.0.29
