@@ -24,3 +24,4 @@
 - pkg:nuget/IFY.Phorm.SqlClient@1.7.3
 - pkg:nuget/IFY.Phorm.SqlClient@1.7.4
 - pkg:nuget/IFY.Phorm.SqlClient@2.0.0
+- pkg:nuget/IFY.Phorm.SqlClient@3.0.2
