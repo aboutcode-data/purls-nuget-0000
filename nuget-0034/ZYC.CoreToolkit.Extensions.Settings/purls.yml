@@ -36,3 +36,5 @@
 - pkg:nuget/ZYC.CoreToolkit.Extensions.Settings@3.8.6
 - pkg:nuget/ZYC.CoreToolkit.Extensions.Settings@3.9.2
 - pkg:nuget/ZYC.CoreToolkit.Extensions.Settings@4.0.8
+- pkg:nuget/ZYC.CoreToolkit.Extensions.Settings@4.1.2
+- pkg:nuget/ZYC.CoreToolkit.Extensions.Settings@4.1.3
