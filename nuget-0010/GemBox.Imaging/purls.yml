@@ -349,6 +349,7 @@
 - pkg:nuget/GemBox.Imaging@2026.10.104
 - pkg:nuget/GemBox.Imaging@2026.11.109
 - pkg:nuget/GemBox.Imaging@2026.12.104
+- pkg:nuget/GemBox.Imaging@2026.12.106
 - pkg:nuget/GemBox.Imaging@2026.2.109
 - pkg:nuget/GemBox.Imaging@2026.3.100
 - pkg:nuget/GemBox.Imaging@2026.4.100
