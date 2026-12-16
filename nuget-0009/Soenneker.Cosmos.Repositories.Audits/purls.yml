@@ -21,6 +21,9 @@
 - pkg:nuget/Soenneker.Cosmos.Repositories.Audits@11.0.974
 - pkg:nuget/Soenneker.Cosmos.Repositories.Audits@11.0.977
 - pkg:nuget/Soenneker.Cosmos.Repositories.Audits@11.0.986
+- pkg:nuget/Soenneker.Cosmos.Repositories.Audits@11.0.992
+- pkg:nuget/Soenneker.Cosmos.Repositories.Audits@11.0.995
+- pkg:nuget/Soenneker.Cosmos.Repositories.Audits@11.0.999
 - pkg:nuget/Soenneker.Cosmos.Repositories.Audits@3.0.1
 - pkg:nuget/Soenneker.Cosmos.Repositories.Audits@3.0.10
 - pkg:nuget/Soenneker.Cosmos.Repositories.Audits@3.0.100
