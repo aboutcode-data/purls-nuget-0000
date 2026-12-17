@@ -179,6 +179,7 @@
 - pkg:nuget/EmailHippo.Assess.Api.Client@1.1.503
 - pkg:nuget/EmailHippo.Assess.Api.Client@1.1.504
 - pkg:nuget/EmailHippo.Assess.Api.Client@1.1.509
+- pkg:nuget/EmailHippo.Assess.Api.Client@1.1.510
 - pkg:nuget/EmailHippo.Assess.Api.Client@1.1.52
 - pkg:nuget/EmailHippo.Assess.Api.Client@1.1.54
 - pkg:nuget/EmailHippo.Assess.Api.Client@1.1.56
