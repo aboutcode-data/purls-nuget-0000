@@ -12,6 +12,7 @@
 - pkg:nuget/Leadping.OpenApiClient@1.0.163
 - pkg:nuget/Leadping.OpenApiClient@1.0.164
 - pkg:nuget/Leadping.OpenApiClient@1.0.165
+- pkg:nuget/Leadping.OpenApiClient@1.0.169
 - pkg:nuget/Leadping.OpenApiClient@1.0.17
 - pkg:nuget/Leadping.OpenApiClient@1.0.19
 - pkg:nuget/Leadping.OpenApiClient@1.0.25
