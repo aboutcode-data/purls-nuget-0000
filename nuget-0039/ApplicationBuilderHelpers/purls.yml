@@ -175,6 +175,7 @@
 - pkg:nuget/ApplicationBuilderHelpers@4.1.169%2Bbuild.20261022103316.b58fd1b
 - pkg:nuget/ApplicationBuilderHelpers@4.1.171%2Bbuild.20261026103504.2ff3ff1
 - pkg:nuget/ApplicationBuilderHelpers@4.1.172%2Bbuild.20261027103228.24626ab
+- pkg:nuget/ApplicationBuilderHelpers@4.1.195%2Bbuild.20261216183044.3ad2930
 - pkg:nuget/ApplicationBuilderHelpers@4.1.28%2Bbuild.20260401120204.944c2ea
 - pkg:nuget/ApplicationBuilderHelpers@4.1.29%2Bbuild.20260402103204.2a2c75b
 - pkg:nuget/ApplicationBuilderHelpers@4.1.30%2Bbuild.20260402103950.753efb5
