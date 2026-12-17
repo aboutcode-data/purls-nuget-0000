@@ -6,6 +6,7 @@
 - pkg:nuget/DeepInfra.CLI@1.0.2-dev.126
 - pkg:nuget/DeepInfra.CLI@1.0.2-dev.127
 - pkg:nuget/DeepInfra.CLI@1.0.2-dev.13
+- pkg:nuget/DeepInfra.CLI@1.0.2-dev.133
 - pkg:nuget/DeepInfra.CLI@1.0.2-dev.14
 - pkg:nuget/DeepInfra.CLI@1.0.2-dev.25
 - pkg:nuget/DeepInfra.CLI@1.0.2-dev.32
