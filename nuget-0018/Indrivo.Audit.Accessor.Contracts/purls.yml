@@ -18,3 +18,4 @@
 - pkg:nuget/Indrivo.Audit.Accessor.Contracts@1.0.9
 - pkg:nuget/Indrivo.Audit.Accessor.Contracts@1.1.0
 - pkg:nuget/Indrivo.Audit.Accessor.Contracts@1.1.1
+- pkg:nuget/Indrivo.Audit.Accessor.Contracts@1.3.0
