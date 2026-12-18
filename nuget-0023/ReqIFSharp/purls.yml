@@ -12,6 +12,7 @@
 - pkg:nuget/ReqIFSharp@1.4.0
 - pkg:nuget/ReqIFSharp@1.4.1
 - pkg:nuget/ReqIFSharp@10.0.1
+- pkg:nuget/ReqIFSharp@11.0.0
 - pkg:nuget/ReqIFSharp@2.0.0
 - pkg:nuget/ReqIFSharp@3.0.0
 - pkg:nuget/ReqIFSharp@3.0.1
