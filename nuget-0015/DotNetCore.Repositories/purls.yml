@@ -345,6 +345,7 @@
 - pkg:nuget/DotNetCore.Repositories@20.27.0
 - pkg:nuget/DotNetCore.Repositories@21.0.0
 - pkg:nuget/DotNetCore.Repositories@21.1.0
+- pkg:nuget/DotNetCore.Repositories@22.0.0
 - pkg:nuget/DotNetCore.Repositories@5.0.0
 - pkg:nuget/DotNetCore.Repositories@5.2.0
 - pkg:nuget/DotNetCore.Repositories@5.5.0

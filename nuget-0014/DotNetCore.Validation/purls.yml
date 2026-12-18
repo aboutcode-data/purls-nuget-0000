@@ -346,6 +346,7 @@
 - pkg:nuget/DotNetCore.Validation@20.27.0
 - pkg:nuget/DotNetCore.Validation@21.0.0
 - pkg:nuget/DotNetCore.Validation@21.1.0
+- pkg:nuget/DotNetCore.Validation@22.0.0
 - pkg:nuget/DotNetCore.Validation@3.0.0
 - pkg:nuget/DotNetCore.Validation@5.0.0
 - pkg:nuget/DotNetCore.Validation@5.2.0
