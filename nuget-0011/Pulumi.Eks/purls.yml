@@ -396,3 +396,4 @@
 - pkg:nuget/Pulumi.Eks@4.4.0-alpha.1790147064
 - pkg:nuget/Pulumi.Eks@4.4.0-alpha.1790235441
 - pkg:nuget/Pulumi.Eks@4.8.0-alpha.1797318733
+- pkg:nuget/Pulumi.Eks@4.8.0-alpha.1797633565
