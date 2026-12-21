@@ -36,3 +36,5 @@
 - pkg:nuget/Eternet.Build.Evidence.Contracts@2.8.44
 - pkg:nuget/Eternet.Build.Evidence.Contracts@2.8.5
 - pkg:nuget/Eternet.Build.Evidence.Contracts@2.8.50
+- pkg:nuget/Eternet.Build.Evidence.Contracts@2.8.59
+- pkg:nuget/Eternet.Build.Evidence.Contracts@2.8.61
