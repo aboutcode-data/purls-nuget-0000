@@ -1,4 +1,5 @@
 - pkg:nuget/Soenneker.Utils.Strings.LevenshteinDistance@11.0.342
+- pkg:nuget/Soenneker.Utils.Strings.LevenshteinDistance@11.0.353
 - pkg:nuget/Soenneker.Utils.Strings.LevenshteinDistance@3.0.1
 - pkg:nuget/Soenneker.Utils.Strings.LevenshteinDistance@3.0.10
 - pkg:nuget/Soenneker.Utils.Strings.LevenshteinDistance@3.0.100
