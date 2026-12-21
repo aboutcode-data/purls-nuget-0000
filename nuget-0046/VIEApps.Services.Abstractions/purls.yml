@@ -5,6 +5,7 @@
 - pkg:nuget/VIEApps.Services.Abstractions@10.10.2604.2
 - pkg:nuget/VIEApps.Services.Abstractions@10.10.2610.3
 - pkg:nuget/VIEApps.Services.Abstractions@10.11.2611.1
+- pkg:nuget/VIEApps.Services.Abstractions@10.11.2612.4
 - pkg:nuget/VIEApps.Services.Abstractions@10.2.1812.1
 - pkg:nuget/VIEApps.Services.Abstractions@10.2.1812.2
 - pkg:nuget/VIEApps.Services.Abstractions@10.2.1812.3
