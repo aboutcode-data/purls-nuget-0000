@@ -175,6 +175,7 @@
 - pkg:nuget/Link.Cloud.Core.Shared@1.0.380
 - pkg:nuget/Link.Cloud.Core.Shared@1.0.389
 - pkg:nuget/Link.Cloud.Core.Shared@1.0.39
+- pkg:nuget/Link.Cloud.Core.Shared@1.0.393
 - pkg:nuget/Link.Cloud.Core.Shared@1.0.43
 - pkg:nuget/Link.Cloud.Core.Shared@1.0.46
 - pkg:nuget/Link.Cloud.Core.Shared@1.0.47
