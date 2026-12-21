@@ -84,6 +84,7 @@
 - pkg:nuget/Soenneker.Json.TrimConverter@11.0.896
 - pkg:nuget/Soenneker.Json.TrimConverter@11.0.906
 - pkg:nuget/Soenneker.Json.TrimConverter@11.0.907
+- pkg:nuget/Soenneker.Json.TrimConverter@11.0.912
 - pkg:nuget/Soenneker.Json.TrimConverter@2.0.1
 - pkg:nuget/Soenneker.Json.TrimConverter@2.0.2
 - pkg:nuget/Soenneker.Json.TrimConverter@2.0.78
