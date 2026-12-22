@@ -152,3 +152,4 @@
 - pkg:nuget/WireMock.Org.Abstractions@2.21.0
 - pkg:nuget/WireMock.Org.Abstractions@2.31.0
 - pkg:nuget/WireMock.Org.Abstractions@2.37.0
+- pkg:nuget/WireMock.Org.Abstractions@2.38.0
