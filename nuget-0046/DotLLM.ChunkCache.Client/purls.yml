@@ -31,3 +31,6 @@
 - pkg:nuget/DotLLM.ChunkCache.Client@0.3.0-dev.6233
 - pkg:nuget/DotLLM.ChunkCache.Client@0.3.0-dev.6367
 - pkg:nuget/DotLLM.ChunkCache.Client@0.3.0-dev.6547
+- pkg:nuget/DotLLM.ChunkCache.Client@0.3.0-dev.6638
+- pkg:nuget/DotLLM.ChunkCache.Client@0.3.0-dev.6646
+- pkg:nuget/DotLLM.ChunkCache.Client@0.3.0-dev.6663
