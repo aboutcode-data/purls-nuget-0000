@@ -18,6 +18,7 @@
 - pkg:nuget/Soenneker.Extensions.DateTime.Day@11.0.2126
 - pkg:nuget/Soenneker.Extensions.DateTime.Day@11.0.2129
 - pkg:nuget/Soenneker.Extensions.DateTime.Day@11.0.2130
+- pkg:nuget/Soenneker.Extensions.DateTime.Day@11.0.2143
 - pkg:nuget/Soenneker.Extensions.DateTime.Day@2.1.1
 - pkg:nuget/Soenneker.Extensions.DateTime.Day@2.1.10
 - pkg:nuget/Soenneker.Extensions.DateTime.Day@2.1.100
