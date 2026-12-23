@@ -6,6 +6,7 @@
 - pkg:nuget/Soenneker.Twilio.Calls@11.0.918
 - pkg:nuget/Soenneker.Twilio.Calls@11.0.922
 - pkg:nuget/Soenneker.Twilio.Calls@11.0.928
+- pkg:nuget/Soenneker.Twilio.Calls@11.0.932
 - pkg:nuget/Soenneker.Twilio.Calls@3.0.1
 - pkg:nuget/Soenneker.Twilio.Calls@3.0.10
 - pkg:nuget/Soenneker.Twilio.Calls@3.0.100
