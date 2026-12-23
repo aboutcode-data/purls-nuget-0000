@@ -60,6 +60,7 @@
 - pkg:nuget/OCI.DotNetSDK.Budget@15.0.0
 - pkg:nuget/OCI.DotNetSDK.Budget@15.1.0
 - pkg:nuget/OCI.DotNetSDK.Budget@15.2.0
+- pkg:nuget/OCI.DotNetSDK.Budget@157.0.0
 - pkg:nuget/OCI.DotNetSDK.Budget@16.0.0
 - pkg:nuget/OCI.DotNetSDK.Budget@17.0.0
 - pkg:nuget/OCI.DotNetSDK.Budget@17.1.0
