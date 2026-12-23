@@ -139,6 +139,8 @@
 - pkg:nuget/QLNet@1.13.2-preview.8
 - pkg:nuget/QLNet@1.13.2-preview.80
 - pkg:nuget/QLNet@1.13.3-preview.20
+- pkg:nuget/QLNet@1.13.3-preview.34
+- pkg:nuget/QLNet@1.13.3-preview.35
 - pkg:nuget/QLNet@1.2.0
 - pkg:nuget/QLNet@1.2.0.1
 - pkg:nuget/QLNet@1.2.0.2
