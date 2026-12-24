@@ -6,6 +6,7 @@
 - pkg:nuget/sergen@10.19.0
 - pkg:nuget/sergen@10.2.3
 - pkg:nuget/sergen@10.2.7
+- pkg:nuget/sergen@10.22.0
 - pkg:nuget/sergen@10.3.3
 - pkg:nuget/sergen@10.3.7
 - pkg:nuget/sergen@10.4.0
