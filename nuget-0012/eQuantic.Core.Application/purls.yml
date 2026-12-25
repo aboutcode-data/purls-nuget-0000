@@ -91,3 +91,4 @@
 - pkg:nuget/eQuantic.Core.Application@6.0.0
 - pkg:nuget/eQuantic.Core.Application@7.0.0
 - pkg:nuget/eQuantic.Core.Application@7.4.0
+- pkg:nuget/eQuantic.Core.Application@7.5.0
