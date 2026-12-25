@@ -1,4 +1,5 @@
 - pkg:nuget/Ecng.Data.ORM@1.0.108
+- pkg:nuget/Ecng.Data.ORM@1.0.116
 - pkg:nuget/Ecng.Data.ORM@1.0.16
 - pkg:nuget/Ecng.Data.ORM@1.0.18
 - pkg:nuget/Ecng.Data.ORM@1.0.19
