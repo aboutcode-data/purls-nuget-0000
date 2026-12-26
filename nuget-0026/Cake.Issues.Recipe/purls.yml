@@ -82,3 +82,4 @@
 - pkg:nuget/Cake.Issues.Recipe@5.9.0
 - pkg:nuget/Cake.Issues.Recipe@5.9.1
 - pkg:nuget/Cake.Issues.Recipe@6.1.0
+- pkg:nuget/Cake.Issues.Recipe@7.1.0
