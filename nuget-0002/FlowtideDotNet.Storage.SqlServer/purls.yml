@@ -40,3 +40,4 @@
 - pkg:nuget/FlowtideDotNet.Storage.SqlServer@0.16.0-alpha7
 - pkg:nuget/FlowtideDotNet.Storage.SqlServer@0.16.0-alpha8
 - pkg:nuget/FlowtideDotNet.Storage.SqlServer@0.16.0-alpha9
+- pkg:nuget/FlowtideDotNet.Storage.SqlServer@0.16.0-rc1
