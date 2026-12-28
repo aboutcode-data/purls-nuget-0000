@@ -27,5 +27,7 @@
 - pkg:nuget/Techne.Loom.Abstractions@0.4.13-beta
 - pkg:nuget/Techne.Loom.Abstractions@0.4.19-beta
 - pkg:nuget/Techne.Loom.Abstractions@0.4.20
+- pkg:nuget/Techne.Loom.Abstractions@0.5.13
+- pkg:nuget/Techne.Loom.Abstractions@0.5.13-beta
 - pkg:nuget/Techne.Loom.Abstractions@0.5.2
 - pkg:nuget/Techne.Loom.Abstractions@0.5.8

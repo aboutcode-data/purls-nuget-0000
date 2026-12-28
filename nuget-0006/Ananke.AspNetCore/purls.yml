@@ -2,3 +2,7 @@
 - pkg:nuget/Ananke.AspNetCore@0.3.0
 - pkg:nuget/Ananke.AspNetCore@0.8.2
 - pkg:nuget/Ananke.AspNetCore@0.8.6
+- pkg:nuget/Ananke.AspNetCore@0.8.8
+- pkg:nuget/Ananke.AspNetCore@0.9.0
+- pkg:nuget/Ananke.AspNetCore@0.9.1
+- pkg:nuget/Ananke.AspNetCore@0.9.3
