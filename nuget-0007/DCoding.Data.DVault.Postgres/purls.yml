@@ -1,3 +1,8 @@
 - pkg:nuget/DCoding.Data.DVault.Postgres@0.13.0
 - pkg:nuget/DCoding.Data.DVault.Postgres@0.15.0
+- pkg:nuget/DCoding.Data.DVault.Postgres@0.24.0
 - pkg:nuget/DCoding.Data.DVault.Postgres@0.8.0
+- pkg:nuget/DCoding.Data.DVault.Postgres@10.33.0
+- pkg:nuget/DCoding.Data.DVault.Postgres@10.38.0
+- pkg:nuget/DCoding.Data.DVault.Postgres@8.33.0
+- pkg:nuget/DCoding.Data.DVault.Postgres@8.38.0
