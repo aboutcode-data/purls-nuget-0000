@@ -10,6 +10,17 @@
 - pkg:nuget/Soenneker.Email.Dispatcher@11.0.548
 - pkg:nuget/Soenneker.Email.Dispatcher@11.0.552
 - pkg:nuget/Soenneker.Email.Dispatcher@11.0.555
+- pkg:nuget/Soenneker.Email.Dispatcher@11.0.575
+- pkg:nuget/Soenneker.Email.Dispatcher@11.0.583
+- pkg:nuget/Soenneker.Email.Dispatcher@11.0.591
+- pkg:nuget/Soenneker.Email.Dispatcher@11.0.595
+- pkg:nuget/Soenneker.Email.Dispatcher@11.0.596
+- pkg:nuget/Soenneker.Email.Dispatcher@11.0.604
+- pkg:nuget/Soenneker.Email.Dispatcher@11.0.607
+- pkg:nuget/Soenneker.Email.Dispatcher@11.0.615
+- pkg:nuget/Soenneker.Email.Dispatcher@11.0.617
+- pkg:nuget/Soenneker.Email.Dispatcher@11.0.618
+- pkg:nuget/Soenneker.Email.Dispatcher@11.0.625
 - pkg:nuget/Soenneker.Email.Dispatcher@3.0.10
 - pkg:nuget/Soenneker.Email.Dispatcher@3.0.11
 - pkg:nuget/Soenneker.Email.Dispatcher@3.0.12
