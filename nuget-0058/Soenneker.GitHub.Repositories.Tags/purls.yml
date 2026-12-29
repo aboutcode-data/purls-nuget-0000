@@ -26,6 +26,7 @@
 - pkg:nuget/Soenneker.GitHub.Repositories.Tags@11.0.1202
 - pkg:nuget/Soenneker.GitHub.Repositories.Tags@11.0.1203
 - pkg:nuget/Soenneker.GitHub.Repositories.Tags@11.0.1205
+- pkg:nuget/Soenneker.GitHub.Repositories.Tags@11.0.1212
 - pkg:nuget/Soenneker.GitHub.Repositories.Tags@3.0.1
 - pkg:nuget/Soenneker.GitHub.Repositories.Tags@3.0.10
 - pkg:nuget/Soenneker.GitHub.Repositories.Tags@3.0.100
