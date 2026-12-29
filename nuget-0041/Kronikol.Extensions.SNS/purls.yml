@@ -59,7 +59,9 @@
 - pkg:nuget/Kronikol.Extensions.SNS@5.34.1
 - pkg:nuget/Kronikol.Extensions.SNS@5.35.2
 - pkg:nuget/Kronikol.Extensions.SNS@5.36.5
+- pkg:nuget/Kronikol.Extensions.SNS@5.38.2
 - pkg:nuget/Kronikol.Extensions.SNS@5.4.2
+- pkg:nuget/Kronikol.Extensions.SNS@5.41.0
 - pkg:nuget/Kronikol.Extensions.SNS@5.5.3
 - pkg:nuget/Kronikol.Extensions.SNS@5.6.0
 - pkg:nuget/Kronikol.Extensions.SNS@5.7.3
