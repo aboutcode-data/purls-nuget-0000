@@ -20,6 +20,7 @@
 - pkg:nuget/Soenneker.Stoplight.OpenApiBundler@11.0.276
 - pkg:nuget/Soenneker.Stoplight.OpenApiBundler@11.0.284
 - pkg:nuget/Soenneker.Stoplight.OpenApiBundler@11.0.286
+- pkg:nuget/Soenneker.Stoplight.OpenApiBundler@11.0.289
 - pkg:nuget/Soenneker.Stoplight.OpenApiBundler@4.0.101
 - pkg:nuget/Soenneker.Stoplight.OpenApiBundler@4.0.104
 - pkg:nuget/Soenneker.Stoplight.OpenApiBundler@4.0.117
