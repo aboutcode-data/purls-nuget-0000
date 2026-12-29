@@ -716,6 +716,7 @@
 - pkg:nuget/Org.Cdk8s.Grafana@0.1.842
 - pkg:nuget/Org.Cdk8s.Grafana@0.1.846
 - pkg:nuget/Org.Cdk8s.Grafana@0.1.85
+- pkg:nuget/Org.Cdk8s.Grafana@0.1.854
 - pkg:nuget/Org.Cdk8s.Grafana@0.1.86
 - pkg:nuget/Org.Cdk8s.Grafana@0.1.87
 - pkg:nuget/Org.Cdk8s.Grafana@0.1.88
