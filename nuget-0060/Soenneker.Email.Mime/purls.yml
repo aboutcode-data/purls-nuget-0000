@@ -13,6 +13,7 @@
 - pkg:nuget/Soenneker.Email.Mime@11.0.691
 - pkg:nuget/Soenneker.Email.Mime@11.0.703
 - pkg:nuget/Soenneker.Email.Mime@11.0.708
+- pkg:nuget/Soenneker.Email.Mime@11.0.712
 - pkg:nuget/Soenneker.Email.Mime@3.0.1
 - pkg:nuget/Soenneker.Email.Mime@3.0.10
 - pkg:nuget/Soenneker.Email.Mime@3.0.100
