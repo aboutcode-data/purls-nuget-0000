@@ -12,3 +12,5 @@
 - pkg:nuget/AutoDomain.Modules.Core.Security@4.2.86
 - pkg:nuget/AutoDomain.Modules.Core.Security@4.2.90
 - pkg:nuget/AutoDomain.Modules.Core.Security@4.3.21
+- pkg:nuget/AutoDomain.Modules.Core.Security@4.3.42
+- pkg:nuget/AutoDomain.Modules.Core.Security@4.3.44
