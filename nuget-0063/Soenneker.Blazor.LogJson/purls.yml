@@ -85,6 +85,8 @@
 - pkg:nuget/Soenneker.Blazor.LogJson@11.0.2072
 - pkg:nuget/Soenneker.Blazor.LogJson@11.0.2078
 - pkg:nuget/Soenneker.Blazor.LogJson@11.0.2080
+- pkg:nuget/Soenneker.Blazor.LogJson@11.0.2084
+- pkg:nuget/Soenneker.Blazor.LogJson@11.0.2085
 - pkg:nuget/Soenneker.Blazor.LogJson@2.0.1
 - pkg:nuget/Soenneker.Blazor.LogJson@2.0.2
 - pkg:nuget/Soenneker.Blazor.LogJson@2.0.57
