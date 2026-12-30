@@ -16,6 +16,7 @@
 - pkg:nuget/Soenneker.Together.OpenApiClientUtil@11.0.319
 - pkg:nuget/Soenneker.Together.OpenApiClientUtil@11.0.326
 - pkg:nuget/Soenneker.Together.OpenApiClientUtil@11.0.331
+- pkg:nuget/Soenneker.Together.OpenApiClientUtil@11.0.332
 - pkg:nuget/Soenneker.Together.OpenApiClientUtil@4.0.101
 - pkg:nuget/Soenneker.Together.OpenApiClientUtil@4.0.104
 - pkg:nuget/Soenneker.Together.OpenApiClientUtil@4.0.106
