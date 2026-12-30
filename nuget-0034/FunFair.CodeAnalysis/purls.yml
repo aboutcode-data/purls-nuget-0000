@@ -2024,6 +2024,7 @@
 - pkg:nuget/FunFair.CodeAnalysis@7.2.34.2943-pull-556-merge
 - pkg:nuget/FunFair.CodeAnalysis@7.2.34.2946-main
 - pkg:nuget/FunFair.CodeAnalysis@7.2.34.2988-main
+- pkg:nuget/FunFair.CodeAnalysis@7.2.34.2990-main
 - pkg:nuget/FunFair.CodeAnalysis@7.2.4.2104-main
 - pkg:nuget/FunFair.CodeAnalysis@7.2.4.2112-main
 - pkg:nuget/FunFair.CodeAnalysis@7.2.6.2131-benchmark-basel
