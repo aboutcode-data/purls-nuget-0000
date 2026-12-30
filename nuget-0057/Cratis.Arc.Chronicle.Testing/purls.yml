@@ -119,3 +119,5 @@
 - pkg:nuget/Cratis.Arc.Chronicle.Testing@25.86.0
 - pkg:nuget/Cratis.Arc.Chronicle.Testing@25.87.0
 - pkg:nuget/Cratis.Arc.Chronicle.Testing@25.87.1
+- pkg:nuget/Cratis.Arc.Chronicle.Testing@25.93.4
+- pkg:nuget/Cratis.Arc.Chronicle.Testing@25.94.0
