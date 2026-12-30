@@ -23,6 +23,7 @@
 - pkg:nuget/Soenneker.SendGrid.HttpClients@11.0.224
 - pkg:nuget/Soenneker.SendGrid.HttpClients@11.0.226
 - pkg:nuget/Soenneker.SendGrid.HttpClients@11.0.228
+- pkg:nuget/Soenneker.SendGrid.HttpClients@11.0.245
 - pkg:nuget/Soenneker.SendGrid.HttpClients@4.0.101
 - pkg:nuget/Soenneker.SendGrid.HttpClients@4.0.123
 - pkg:nuget/Soenneker.SendGrid.HttpClients@4.0.126
