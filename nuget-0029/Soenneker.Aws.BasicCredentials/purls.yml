@@ -10,6 +10,7 @@
 - pkg:nuget/Soenneker.Aws.BasicCredentials@11.0.415
 - pkg:nuget/Soenneker.Aws.BasicCredentials@11.0.417
 - pkg:nuget/Soenneker.Aws.BasicCredentials@11.0.423
+- pkg:nuget/Soenneker.Aws.BasicCredentials@11.0.434
 - pkg:nuget/Soenneker.Aws.BasicCredentials@3.0.1
 - pkg:nuget/Soenneker.Aws.BasicCredentials@3.0.10
 - pkg:nuget/Soenneker.Aws.BasicCredentials@3.0.11
