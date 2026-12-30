@@ -31,6 +31,7 @@
 - pkg:nuget/Sinovel.RestApi.BaseInfo@1.2.4
 - pkg:nuget/Sinovel.RestApi.BaseInfo@1.2.5
 - pkg:nuget/Sinovel.RestApi.BaseInfo@1.2.6
+- pkg:nuget/Sinovel.RestApi.BaseInfo@10.2.0
 - pkg:nuget/Sinovel.RestApi.BaseInfo@8.0.0
 - pkg:nuget/Sinovel.RestApi.BaseInfo@8.0.1
 - pkg:nuget/Sinovel.RestApi.BaseInfo@8.0.3
