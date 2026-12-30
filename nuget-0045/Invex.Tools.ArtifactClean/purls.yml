@@ -6,3 +6,6 @@
 - pkg:nuget/Invex.Tools.ArtifactClean@3.0.0-rc.26
 - pkg:nuget/Invex.Tools.ArtifactClean@3.1.0
 - pkg:nuget/Invex.Tools.ArtifactClean@3.2.0-rc.2
+- pkg:nuget/Invex.Tools.ArtifactClean@3.3.0
+- pkg:nuget/Invex.Tools.ArtifactClean@3.3.0-rc.20
+- pkg:nuget/Invex.Tools.ArtifactClean@3.3.0-rc.22
