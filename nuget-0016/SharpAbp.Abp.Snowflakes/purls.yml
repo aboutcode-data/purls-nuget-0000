@@ -193,3 +193,4 @@
 - pkg:nuget/SharpAbp.Abp.Snowflakes@4.7.10
 - pkg:nuget/SharpAbp.Abp.Snowflakes@4.8.0
 - pkg:nuget/SharpAbp.Abp.Snowflakes@6.0.1
+- pkg:nuget/SharpAbp.Abp.Snowflakes@6.2.0
