@@ -3,3 +3,4 @@
 - pkg:nuget/ClearDomain.Identity@0.9.4
 - pkg:nuget/ClearDomain.Identity@0.9.5
 - pkg:nuget/ClearDomain.Identity@0.9.6
+- pkg:nuget/ClearDomain.Identity@1.11.1
