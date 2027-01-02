@@ -29,6 +29,8 @@
 - pkg:nuget/Soenneker.X.ClientUtil@11.0.662
 - pkg:nuget/Soenneker.X.ClientUtil@11.0.663
 - pkg:nuget/Soenneker.X.ClientUtil@11.0.664
+- pkg:nuget/Soenneker.X.ClientUtil@11.0.674
+- pkg:nuget/Soenneker.X.ClientUtil@11.0.675
 - pkg:nuget/Soenneker.X.ClientUtil@3.0.1
 - pkg:nuget/Soenneker.X.ClientUtil@3.0.10
 - pkg:nuget/Soenneker.X.ClientUtil@3.0.11
