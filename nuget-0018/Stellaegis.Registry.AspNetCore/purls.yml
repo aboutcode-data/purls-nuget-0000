@@ -1,1 +1,2 @@
 - pkg:nuget/Stellaegis.Registry.AspNetCore@7.0.0
+- pkg:nuget/Stellaegis.Registry.AspNetCore@8.2.0
