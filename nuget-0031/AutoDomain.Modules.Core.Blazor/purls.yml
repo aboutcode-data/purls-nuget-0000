@@ -26,3 +26,5 @@
 - pkg:nuget/AutoDomain.Modules.Core.Blazor@4.3.898
 - pkg:nuget/AutoDomain.Modules.Core.Blazor@4.3.912
 - pkg:nuget/AutoDomain.Modules.Core.Blazor@4.3.916
+- pkg:nuget/AutoDomain.Modules.Core.Blazor@4.3.921
+- pkg:nuget/AutoDomain.Modules.Core.Blazor@4.3.923
